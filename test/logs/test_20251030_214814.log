@@ -1,0 +1,5 @@
+2025-10-30 21:48:14,718 - INFO - ===== Test: BannerBuzz Purchase Flow Started =====
+2025-10-30 21:48:14,718 - INFO - Selecting first product from homepage.
+2025-10-30 21:48:35,136 - INFO - Choosing default product options (if available).
+2025-10-30 21:48:35,137 - INFO - Clicking on 'Select Design Method' button.
+2025-10-30 21:48:39,824 - INFO - Choosing 'Upload Artwork' option.

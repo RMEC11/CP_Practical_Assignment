@@ -1,0 +1,11 @@
+2025-11-01 09:19:42,750 - INFO - ===== Test: BannerBuzz Purchase Flow Started =====
+2025-11-01 09:19:42,751 - INFO - Selecting first product from homepage.
+2025-11-01 09:19:52,114 - INFO - Choose Product Orientation
+2025-11-01 09:19:55,633 - INFO - Choose Product Size
+2025-11-01 09:20:00,279 - INFO - Choosing default product options (if available).
+2025-11-01 09:20:00,280 - INFO - Clicking on 'Select Design Method' button.
+2025-11-01 09:20:04,739 - INFO - Choosing 'Upload Artwork' option.
+2025-11-01 09:20:09,104 - INFO - Uploading file: C:/Users/Admin/PycharmProjects/CPProject/sample.jpg
+2025-11-01 09:20:12,298 - INFO - Clicking 'Add to Cart' button.
+2025-11-01 09:20:16,605 - INFO - Updating quantity to 5
+2025-11-01 09:20:29,158 - INFO - Test Completed Successfully

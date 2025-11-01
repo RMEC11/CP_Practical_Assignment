@@ -1,0 +1,4 @@
+2025-11-01 13:12:52,190 - INFO - ===== Test: BannerBuzz Purchase Flow Started =====
+2025-11-01 13:12:52,192 - INFO - Selecting first product from homepage.
+2025-11-01 13:13:13,831 - INFO - Updating quantity to 5
+2025-11-01 13:13:22,674 - INFO - Test Completed Successfully
