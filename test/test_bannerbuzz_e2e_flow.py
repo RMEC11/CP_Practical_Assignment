@@ -18,7 +18,7 @@ class TestBannerBuzzFlow:
         home.select_first_product()
 
         product.choose_product_size()
-        
+
         product.choose_product_side()
         product.choose_product_upgrade()
         product.choose_product_hanging_option()

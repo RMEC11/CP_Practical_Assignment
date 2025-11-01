@@ -1,0 +1,13 @@
+[32mINFO    [0m BannerBuzzLogger:HomePage.py:15 Selecting first product from homepage.
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Product Size
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Product Side
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Upgrade Premium
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Hanging Option
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Lamination Option
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Wind Span Option
+[32mINFO    [0m BannerBuzzLogger:ProductPage.py:53 Entered Pantone color comment successfully.
+[32mINFO    [0m BannerBuzzLogger:ProductPage.py:57 Entered User comment successfully.
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Select Design Method Button
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Upload Artwork Option
+[32mINFO    [0m BannerBuzzLogger:utils.py:18 Clicked on Add to Cart Button
+[32mINFO    [0m BannerBuzzLogger:test_bannerbuzz_e2e_flow.py:37 Test Completed Successfully
