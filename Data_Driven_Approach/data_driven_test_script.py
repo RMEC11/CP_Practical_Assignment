@@ -18,7 +18,7 @@ for row in range(2, sheet.max_row + 1):
     time.sleep(3)
 
     try:
-        price_element = driver.find_element(By.XPATH,"//div[contains(@class,'NewPriceBox')]")
+        price_element = driver.find_element(By.XPATH, "//div[contains(@class,'NewPriceBox')]")
         price = price_element.text.strip()
     except Exception as e:
         price = "Not Found"
